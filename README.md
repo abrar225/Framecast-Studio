@@ -1,4 +1,6 @@
-# Framecast Studio
+<img src=".github/project-cover.svg" width="100%" alt="Framecast Studio · Record your screen and stream live from a Mac.">
+
+[Walkthrough](https://abrar225.github.io/Framecast-Studio/) · [Swift source](Sources/) · [Tests](Tests/)
 
 A free, MIT-licensed native macOS broadcast and recording studio for composing dual-canvas screen and camera scenes, multi-destination live streaming (YouTube, Twitch, Kick, RTMP), recording high-fidelity landscape and portrait video, and studio-grade 32-bit float audio mixing. This is an independent clean-room implementation with zero telemetry and 100% local-first privacy.
 
